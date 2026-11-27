@@ -47,6 +47,7 @@ if __name__ == "__main__":
     except Exception as e:
             print(f"ERROR loading configuration: {e}")
 
+    mcp.run(transport="sse")
 
     print("\nThis script defines the MCP server instance.")
     print("To run the server with dependency management, use the command:")
